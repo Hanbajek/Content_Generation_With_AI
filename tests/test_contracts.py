@@ -4,11 +4,13 @@ import importlib.util
 import json
 import sys
 import unittest
+import tempfile
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
 from project_paths import runtime_dir
+from check_release import source_hash_matches
 UI=runtime_dir()/'app/interface'
 sys.path.insert(0,str(UI if UI.exists() else ROOT/'src/interface'))
 
@@ -52,7 +54,31 @@ class ReleaseContract(unittest.TestCase):
         for row in manifest:
             if row.get('excluded_from_public'):continue
             with self.subTest(path=row['repository']):
-                self.assertEqual(hashlib.sha256((ROOT/row['repository']).read_bytes()).hexdigest(),row['organized_sha256'])
+                self.assertTrue(source_hash_matches(ROOT/row['repository'],row['organized_sha256']))
+
+    def test_source_hash_accepts_only_line_ending_changes(self):
+        lf=b'first line\nsecond line\n'
+        crlf=lf.replace(b'\n',b'\r\n')
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/'sample.py'
+            for expected_data in (lf,crlf):
+                expected=hashlib.sha256(expected_data).hexdigest()
+                for actual in (lf,crlf):
+                    path.write_bytes(actual)
+                    self.assertTrue(source_hash_matches(path,expected))
+                for actual in (b'changed line\nsecond line\n',lf+b' ',lf.rstrip(b'\n')):
+                    path.write_bytes(actual)
+                    self.assertFalse(source_hash_matches(path,expected))
+
+    def test_binary_hash_remains_exact(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/'sample.png'
+            original=b'first\r\nsecond\r\n'
+            expected=hashlib.sha256(original).hexdigest()
+            path.write_bytes(original)
+            self.assertTrue(source_hash_matches(path,expected))
+            path.write_bytes(original.replace(b'\r\n',b'\n'))
+            self.assertFalse(source_hash_matches(path,expected))
 
     def test_private_runtime_assets_are_ignored(self):
         rules=(ROOT/'.gitignore').read_text('utf-8').splitlines()

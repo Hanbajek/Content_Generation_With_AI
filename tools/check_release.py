@@ -9,6 +9,20 @@ from project_paths import ROOT, read, runtime_dir
 PUBLIC_DIRS=('src','tools','config','docs','examples','tests','requirements','.github')
 PUBLIC_ROOT=('README.md','.gitignore','.gitattributes','.env.example','iniciar.ps1','requirements.txt')
 
+def source_hash_matches(path, expected):
+    """Accept Git line-ending conversion for UTF-8 sources; binary hashes stay exact."""
+    data=path.read_bytes()
+    if hashlib.sha256(data).hexdigest()==expected:
+        return True
+    if path.suffix.lower() not in ('.py','.md','.json','.txt','.ps1','.js','.html','.css','.yml','.yaml'):
+        return False
+    try:data.decode('utf-8')
+    except UnicodeDecodeError:return False
+    lf=data.replace(b'\r\n',b'\n')
+    return any(hashlib.sha256(candidate).hexdigest()==expected
+               for candidate in (lf,lf.replace(b'\n',b'\r\n')))
+
+
 def public_files():
     files=[]
     for name in PUBLIC_DIRS:
@@ -43,7 +57,7 @@ def inspect_release():
     for row in read(ROOT/'config/source_manifest.json'):
         if row.get('excluded_from_public'):continue
         path=ROOT/row['repository']
-        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest()!=row['organized_sha256']:
+        if not path.is_file() or not source_hash_matches(path,row['organized_sha256']):
             problems.append(dict(path=row['repository'],reason='Provenance hash mismatch'))
     return dict(public_files=len(files),public_bytes=sum(p.stat().st_size for p in files),success=not problems,problems=problems,
                 note='Checks publication integrity; inference, scientific validity and licensing require separate evidence.')
