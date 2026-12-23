@@ -1,4 +1,4 @@
-# TDG UNAL · Borradores gráficos con IA
+# TDG UNAL · Generación de Contenido con IA
 
 Generación local de redacción y composiciones universitarias a partir de una solicitud guiada. El flujo combina **Qwen3-4B, recuperación BGE-M3, PixArt Sigma con adaptador y un compositor PNG/SVG**.
 
