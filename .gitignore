@@ -1,0 +1,28 @@
+# Original sources, local paths and unpublished institutional resources
+/private/
+/resources/
+/runtime/
+/.env
+/.env.*
+!/.env.example
+# Model weights and generated/private artefacts never enter the code repository
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.npy
+*.sqlite*
+*.db
+*.log
+*.zip
+*.tmp
+*.part
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+envs/
+.cache/
+.DS_Store
+Thumbs.db

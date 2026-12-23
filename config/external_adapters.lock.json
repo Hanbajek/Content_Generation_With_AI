@@ -1,0 +1,14 @@
+[
+  {
+    "resource": "pixart_adapter",
+    "file": "adapter_config.json",
+    "sha256": "568013263e6f64c5af601feeed00c90e3389d67de1e44ac11107a4a531cc52e1",
+    "bytes": 1282
+  },
+  {
+    "resource": "pixart_adapter",
+    "file": "adapter_model.safetensors",
+    "sha256": "37929722ddba7224e84814653ad0f71c32d42daa0b5f7441b5543a1809f0e498",
+    "bytes": 33090648
+  }
+]

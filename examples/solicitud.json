@@ -1,0 +1,14 @@
+{
+  "prompt": "Invita a la comunidad universitaria a un encuentro para intercambiar ideas sobre el cuidado del campus. Propón una redacción breve, clara y atractiva. No hay fecha, hora ni lugar confirmados.",
+  "dependency": "Bienestar Universitario",
+  "kind": "invitacion",
+  "subtitle": "auto",
+  "body": "include",
+  "cta": "auto",
+  "slogan": "omit",
+  "length": "short",
+  "style": "auto",
+  "scenes": "integrated",
+  "mood": "auto",
+  "quantity": 3
+}

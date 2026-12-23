@@ -1,0 +1,97 @@
+[
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/common.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/common.py",
+    "sha256": "f9248dfe579ca95a31aa751f5ecffd7ec950d25d60a0b5d7fe07466c4d539989"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/compilar_prompt_visual.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/compilar_prompt_visual.py",
+    "sha256": "ea789a06be3ba2fd0788bcf44b6dfd575ff789c4c7581d8d8a869ab6a5a6a898"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/contrato_brief_visual.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/contrato_brief_visual.py",
+    "sha256": "e259f0e8e8663cc2fc210f92d10e11484ee96b628701ddf45b81ca3c23b2895a"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/contrato_escena_fisica.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/contrato_escena_fisica.py",
+    "sha256": "375662d1099931ad22ceb3bb2665f0c653e3e5003ffc65d2b4df645a8d09f725"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/controles_escena.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/controles_escena.py",
+    "sha256": "8d730f18017b662a2d21146332a503328d300dbc11bad46fecb0e346792f1399"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/direccion_arte.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/direccion_arte.py",
+    "sha256": "ff8aae97fe6bc7a62f7527880c566a15d3673db522b78d74750c168e35f0beac"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/diseno_compartido.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/diseno_compartido.py",
+    "sha256": "59def499a49c3fd127d33ef9eaad8abf1e64208780120c3826d9076ff61cd33f"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/distribucion_flexible.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/distribucion_flexible.py",
+    "sha256": "a48f5c23ab5e64decca960e783d25569b89340700fe64bf0feb1c261dcc8b9c3"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/equilibrio_composicion.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/equilibrio_composicion.py",
+    "sha256": "4d9ef86342aca8c02edafb3564c700e05491a5511e217954a4beec8a0e2e178d"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/espacio_editorial.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/espacio_editorial.py",
+    "sha256": "24a2c1a53c071f89b5f6c1b2e298c5b2ca80bbc1f5b7ee5145647a2412364ea7"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/estructura_escena.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/estructura_escena.py",
+    "sha256": "da0502a5cb4cd0bc55ba3ad84bf74f0e06e240e3acc4021c654b6fbda3f59c1f"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/estructura_referencias.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/estructura_referencias.py",
+    "sha256": "f2dcf4dd523106e11d86df7c72b9d0dc9c897600956aad1652fa29334f96d62d"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/fondos_editoriales.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/fondos_editoriales.py",
+    "sha256": "ed910de6a726b141fd8ef95f5f44e10fe53a9174d7d7303356805d99c72b13cc"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/layout_automatico.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/layout_automatico.py",
+    "sha256": "fb0d3795bbd42b5411c1818fd41ea355add15eed26854f2e795a528f4fd6da4d"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/layout_diverso.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/layout_diverso.py",
+    "sha256": "2fb770a78cff1660b84f20ae408724601feb745e4d8e8687932e8c6b3bdc6c69"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/plan_composicion.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/plan_composicion.py",
+    "sha256": "bdcf2325de14cbffdd4f2f3a0875ba8a7bdd818b3e7a6f1f81d8b8f53ee93f3d"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/politica_integracion_visual.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/politica_integracion_visual.py",
+    "sha256": "39d96e2d90535f484796fc542cef5ff92f4162a81df7cc58bacb93088253329b"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/tecnica_visual.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/tecnica_visual.py",
+    "sha256": "6aec798383af1b01d0fc529eb0046d5dc75bf6cdb4077107ccb210add08c386f"
+  },
+  {
+    "source": "template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/visibilidad_adornos.py",
+    "target": "project/modulo_visual_integrado/flujo_completo_v1/visibilidad_adornos.py",
+    "sha256": "46a96a784c9f611acea1acacb83fb441f8f7a9d24769e82ff5d8ba026f82d28a"
+  }
+]

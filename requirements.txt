@@ -1,0 +1,2 @@
+# Text environment. Install requirements/visual.txt in a SECOND environment.
+-r requirements/text.txt

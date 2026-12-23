@@ -1,0 +1,14 @@
+{
+  "name": "TDG UNAL — generación de borradores gráficos",
+  "source_policy": "current-interface-evidence-20261130",
+  "host": "127.0.0.1",
+  "port": 8766,
+  "title_font_policy": "preserve current title size",
+  "main_text_adapter": "qwen3_redactor_completo_v1",
+  "main_visual_model": "PixArt Sigma XL 2 1024 MS",
+  "model_snapshots": {
+    "Qwen/Qwen3-4B": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "BAAI/bge-m3": "5617a9f61b028005a4858fdac845db406aefb181",
+    "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS": "e102b3591cc82e97071b8b4cb90d834d0c487207"
+  }
+}

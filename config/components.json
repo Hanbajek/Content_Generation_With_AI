@@ -1,0 +1,1020 @@
+[
+  {
+    "path": "src/backend/experiment_common.py",
+    "purpose": "Lectura y escritura at?mica JSON utilizadas por PixArt.",
+    "exports": [
+      "read",
+      "save"
+    ]
+  },
+  {
+    "path": "src/flow/automatic_typography.py",
+    "purpose": "Tratamientos tipogr?ficos y exportaci?n editable.",
+    "exports": [
+      "font",
+      "e",
+      "paint_panel",
+      "apply_source",
+      "draw_block",
+      "install"
+    ]
+  },
+  {
+    "path": "src/flow/configurar_atributos_por_bloque.py",
+    "purpose": "Instala atributos por bloque y conexiones del planificador actual.",
+    "exports": [
+      "read",
+      "save",
+      "configure",
+      "prepare"
+    ]
+  },
+  {
+    "path": "src/flow/diversidad_propuestas.py",
+    "purpose": "Diferenciaci?n de tres propuestas sin cambiar el tama?o del t?tulo.",
+    "exports": [
+      "validate_transition",
+      "patch_render_audit",
+      "prepare_proposals",
+      "install"
+    ]
+  },
+  {
+    "path": "src/flow/integrar_flujo_tipografico_v1.py",
+    "purpose": "Constructor del flujo actual, interpretaci?n, recuperaci?n y exportaci?n.",
+    "exports": [
+      "read",
+      "save",
+      "sha",
+      "module",
+      "setup",
+      "interpret",
+      "prepare",
+      "recover",
+      "publish"
+    ]
+  },
+  {
+    "path": "src/interface/brief.py",
+    "purpose": "Validaci?n de hechos y compilaci?n del formulario guiado.",
+    "exports": [
+      "BriefError",
+      "parse_date",
+      "compile_brief"
+    ]
+  },
+  {
+    "path": "src/interface/server.py",
+    "purpose": "Servidor HTTP local; sesi?n, previsualizaci?n, cola y descargas.",
+    "exports": [
+      "write",
+      "read",
+      "readiness",
+      "status",
+      "launch",
+      "Handler",
+      "main"
+    ]
+  },
+  {
+    "path": "src/interface/static/app.js",
+    "purpose": "Presentaci?n y comportamiento del formulario local.",
+    "exports": []
+  },
+  {
+    "path": "src/interface/static/index.html",
+    "purpose": "Presentaci?n y comportamiento del formulario local.",
+    "exports": []
+  },
+  {
+    "path": "src/interface/static/style.css",
+    "purpose": "Presentaci?n y comportamiento del formulario local.",
+    "exports": []
+  },
+  {
+    "path": "src/interface/storage.py",
+    "purpose": "Persistencia de solicitudes y resultados en SQLite.",
+    "exports": [
+      "now",
+      "encode",
+      "connect",
+      "initialize",
+      "sync_job",
+      "capture_files",
+      "import_existing",
+      "summary",
+      "export_backup"
+    ]
+  },
+  {
+    "path": "src/interface/visual_policy.py",
+    "purpose": "Separaci?n de preferencias visuales y restricciones del usuario.",
+    "exports": [
+      "plain",
+      "explicit_collage",
+      "resolve",
+      "validate_plan",
+      "install_scene_contract"
+    ]
+  },
+  {
+    "path": "src/interface/worker_tipografia_automatica.py",
+    "purpose": "Puente entre formulario y ejecuci?n congelada; archivo de propuestas.",
+    "exports": [
+      "read",
+      "save",
+      "load",
+      "apply_guided",
+      "safe_fact",
+      "output_preferences",
+      "prepare",
+      "collect",
+      "run"
+    ]
+  },
+  {
+    "path": "src/template/code/biodiversity_trial.py",
+    "purpose": "Medici?n de imagen y textos; build_input gen?rico usado para cualquier tema. El nombre se conserva por compatibilidad.",
+    "exports": [
+      "build_input"
+    ]
+  },
+  {
+    "path": "src/template/code/compact_context.py",
+    "purpose": "Configuraci?n o pol?tica activa: compact context.",
+    "exports": [
+      "compact"
+    ]
+  },
+  {
+    "path": "src/template/code/continuous_composition.py",
+    "purpose": "Configuraci?n o pol?tica activa: continuous composition.",
+    "exports": [
+      "sha",
+      "locate_illustrated_scene",
+      "load_compositor",
+      "arrange",
+      "install"
+    ]
+  },
+  {
+    "path": "src/template/code/editorial_surfaces_v2.py",
+    "purpose": "Configuraci?n o pol?tica activa: editorial surfaces v2.",
+    "exports": [
+      "recolor",
+      "prepare_proposals",
+      "adapt_source",
+      "paint_panel",
+      "install"
+    ]
+  },
+  {
+    "path": "src/template/code/editorial_surfaces_v3.py",
+    "purpose": "Configuraci?n o pol?tica activa: editorial surfaces v3.",
+    "exports": [
+      "recolor",
+      "prepare_proposals",
+      "composite_identity",
+      "adapt_source",
+      "install"
+    ]
+  },
+  {
+    "path": "src/template/code/editorial_text_groups.py",
+    "purpose": "Configuraci?n o pol?tica activa: editorial text groups.",
+    "exports": [
+      "arrange_groups"
+    ]
+  },
+  {
+    "path": "src/template/code/experiment.py",
+    "purpose": "Planificaci?n Qwen, reparaci?n medida, ranking y render del flujo actual.",
+    "exports": [
+      "read",
+      "save",
+      "sha",
+      "generate",
+      "intersect",
+      "resolve",
+      "metrics",
+      "render"
+    ]
+  },
+  {
+    "path": "src/template/code/freedom_policy.py",
+    "purpose": "Configuraci?n o pol?tica activa: freedom policy.",
+    "exports": [
+      "detail_penalty",
+      "install"
+    ]
+  },
+  {
+    "path": "src/template/code/generate_backend.py",
+    "purpose": "Backend PixArt fijado; carga NF4, adaptador y medici?n de inferencia.",
+    "exports": [
+      "token_kwargs",
+      "embedding_call_kwargs",
+      "main"
+    ]
+  },
+  {
+    "path": "src/template/code/institutional_policy.py",
+    "purpose": "Configuraci?n o pol?tica activa: institutional policy.",
+    "exports": [
+      "luminance",
+      "contrast",
+      "ink",
+      "recolor",
+      "adapt_source"
+    ]
+  },
+  {
+    "path": "src/template/code/ornaments_on_scene.py",
+    "purpose": "Configuraci?n o pol?tica activa: ornaments on scene.",
+    "exports": [
+      "plan_content_budget",
+      "panel_layout",
+      "render_ornaments",
+      "install"
+    ]
+  },
+  {
+    "path": "src/template/code/prepare_layout.py",
+    "purpose": "Recuperaci?n espacial y construcci?n del contexto del planificador.",
+    "exports": [
+      "read",
+      "save",
+      "sha",
+      "launch"
+    ]
+  },
+  {
+    "path": "src/template/code/space_groups_v2.py",
+    "purpose": "Configuraci?n o pol?tica activa: space groups v2.",
+    "exports": [
+      "install",
+      "install_rank"
+    ]
+  },
+  {
+    "path": "src/template/code/test_reference_integration.py",
+    "purpose": "Geometr?a e iconos de apoyo importados por el compositor; es un auxiliar de producci?n, no una prueba de tests/.",
+    "exports": [
+      "layout_reference",
+      "render_reference"
+    ]
+  },
+  {
+    "path": "src/template/config.json",
+    "purpose": "Configuraci?n o pol?tica activa: config.",
+    "exports": []
+  },
+  {
+    "path": "src/template/native_compositor/componer.py",
+    "purpose": "Compositor nativo y exportaci?n de texto/paneles.",
+    "exports": [
+      "read_json",
+      "save_json",
+      "rectangle",
+      "overlaps",
+      "validate_geometry",
+      "font_path",
+      "load_font",
+      "wrap_exact",
+      "fit_text",
+      "luminance",
+      "color_metrics",
+      "pixel_box",
+      "confirmed_dependency",
+      "footer_geometry",
+      "validate_text_coverage",
+      "compose",
+      "main"
+    ]
+  },
+  {
+    "path": "src/template/native_compositor/efectos_fondo.py",
+    "purpose": "Render de fondo y paleta: efectos fondo.",
+    "exports": [
+      "render_background_effects"
+    ]
+  },
+  {
+    "path": "src/template/native_compositor/fondo_continuo.py",
+    "purpose": "Render de fondo y paleta: fondo continuo.",
+    "exports": [
+      "source_background",
+      "paint_background",
+      "svg_background"
+    ]
+  },
+  {
+    "path": "src/template/native_compositor/identidad.py",
+    "purpose": "Procedencia y geometr?a del identificador institucional.",
+    "exports": [
+      "default_identity",
+      "identity_geometry"
+    ]
+  },
+  {
+    "path": "src/template/native_compositor/paleta_editorial.py",
+    "purpose": "Render de fondo y paleta: paleta editorial.",
+    "exports": [
+      "palette",
+      "panel_colors"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/03_rag_qwen_lora.py",
+    "purpose": "Redacci?n/RAG y controles: 03 rag qwen lora.",
+    "exports": [
+      "generate_title",
+      "generate_cta",
+      "generate_fidelity",
+      "prepare_editorial_candidate"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/calidad_redaccion.py",
+    "purpose": "Redacci?n/RAG y controles: calidad redaccion.",
+    "exports": [
+      "recognition_intent",
+      "brief_recognition",
+      "voice_system",
+      "registration_notice",
+      "has_content_detail",
+      "scope_alerts",
+      "repeated_words",
+      "voice_notes",
+      "duplicate_body_cta",
+      "cross_field_duplicates",
+      "punctuation_issues",
+      "explicit_optional",
+      "deduplicate_optional",
+      "near_duplicate_optional_fields"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/cobertura_contenido.py",
+    "purpose": "Redacci?n/RAG y controles: cobertura contenido.",
+    "exports": [
+      "normalized",
+      "reader_detail",
+      "audience_is_context",
+      "editorial_context",
+      "requirements",
+      "is_editorial_purpose_copy",
+      "concept_omissions",
+      "check_concepts",
+      "output_catalog",
+      "coverage_key",
+      "literal_coverage_ids",
+      "coverage_evidence_ids",
+      "finalize_coverage"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/contexto_historico.py",
+    "purpose": "Redacci?n/RAG y controles: contexto historico.",
+    "exports": [
+      "enabled",
+      "references",
+      "resolve"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/contexto_institucional.json",
+    "purpose": "Redacci?n/RAG y controles: contexto institucional.",
+    "exports": []
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/contexto_institucional.py",
+    "purpose": "Redacci?n/RAG y controles: contexto institucional.",
+    "exports": [
+      "context",
+      "evidence"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/contexto_siglas.py",
+    "purpose": "Redacci?n/RAG y controles: contexto siglas.",
+    "exports": [
+      "acronyms",
+      "definitions",
+      "evidence_rows",
+      "references"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/contrato_desarrollo_breve.py",
+    "purpose": "Redacci?n/RAG y controles: contrato desarrollo breve.",
+    "exports": [
+      "make_development_messages"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/contrato_editorial.py",
+    "purpose": "Redacci?n/RAG y controles: contrato editorial.",
+    "exports": [
+      "normalized_name",
+      "spelling_equivalent_name",
+      "condolence_context",
+      "validate_phase_meaning",
+      "validate_title",
+      "assess_title",
+      "factual_references",
+      "assess_cta",
+      "action_already_communicated",
+      "make_messages",
+      "style_profile",
+      "validate_output",
+      "make_revision_messages",
+      "make_messages"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/corrector_actual.py",
+    "purpose": "Redacci?n/RAG y controles: corrector actual.",
+    "exports": [
+      "reconstruction_messages"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/cta_editorial.py",
+    "purpose": "Redacci?n/RAG y controles: cta editorial.",
+    "exports": [
+      "refine_cta"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/desarrollo_editorial.py",
+    "purpose": "Redacci?n/RAG y controles: desarrollo editorial.",
+    "exports": [
+      "normalized",
+      "invitation_intent",
+      "misread_request_name",
+      "needs_body",
+      "development_issues",
+      "title_is_brief_copy",
+      "event_context"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/desarrollo_no_redundante.py",
+    "purpose": "Redacci?n/RAG y controles: desarrollo no redundante.",
+    "exports": [
+      "enabled",
+      "observations",
+      "plan",
+      "apply",
+      "local_messages"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/distribucion_editorial.py",
+    "purpose": "Redacci?n/RAG y controles: distribucion editorial.",
+    "exports": [
+      "canonical",
+      "placed_facts",
+      "compact_optional_copy",
+      "distribution_issues",
+      "editorial_observations",
+      "body_facts"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/edicion_editorial.py",
+    "purpose": "Redacci?n/RAG y controles: edicion editorial.",
+    "exports": [
+      "canonical",
+      "editorial_notes",
+      "refine_editorial"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/generacion_inicial.py",
+    "purpose": "Redacci?n/RAG y controles: generacion inicial.",
+    "exports": [
+      "content_schema",
+      "InitialGenerationError",
+      "obtain"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/instrucciones_editoriales.py",
+    "purpose": "Redacci?n/RAG y controles: instrucciones editoriales.",
+    "exports": [
+      "normalized",
+      "instruction_sentence",
+      "split_instructions",
+      "route_instructions",
+      "requested_body",
+      "output_leaks"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/intencion_afirmativa.py",
+    "purpose": "Redacci?n/RAG y controles: intencion afirmativa.",
+    "exports": [
+      "mentions"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/memoria_editorial.py",
+    "purpose": "Redacci?n/RAG y controles: memoria editorial.",
+    "exports": [
+      "canonical",
+      "signature",
+      "tokens",
+      "categories",
+      "Memory",
+      "feedback"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/mensajes_redactor.py",
+    "purpose": "Redacci?n/RAG y controles: mensajes redactor.",
+    "exports": [
+      "sparse_messages",
+      "model_messages",
+      "revision_runtime"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/orientacion_editorial.py",
+    "purpose": "Redacci?n/RAG y controles: orientacion editorial.",
+    "exports": [
+      "reader_message_issues",
+      "enabled",
+      "apply_guidance",
+      "local_revision_context"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/pedido_ordenado.py",
+    "purpose": "Redacci?n/RAG y controles: pedido ordenado.",
+    "exports": [
+      "enabled",
+      "split_detail",
+      "organize",
+      "ordered_messages",
+      "reconstruction",
+      "local_revision"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/precision_inferencia.py",
+    "purpose": "Redacci?n/RAG y controles: precision inferencia.",
+    "exports": [
+      "inference_dtype"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/preparacion_editorial.py",
+    "purpose": "Redacci?n/RAG y controles: preparacion editorial.",
+    "exports": [
+      "prepare"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/proposito_textual.py",
+    "purpose": "Redacci?n/RAG y controles: proposito textual.",
+    "exports": [
+      "source_text",
+      "contract",
+      "purpose_issues",
+      "audience_alerts",
+      "requirement_alerts"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/rag_utils.py",
+    "purpose": "Redacci?n/RAG y controles: rag utils.",
+    "exports": [
+      "cargar_corpus",
+      "texto_para_embedding",
+      "cargar_indice",
+      "recuperar"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/redaccion_fiel.py",
+    "purpose": "Redacci?n/RAG y controles: redaccion fiel.",
+    "exports": [
+      "repair_phase_title",
+      "check_schedule_coverage",
+      "ensure_fidelity",
+      "FidelityError"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/restricciones_numericas.py",
+    "purpose": "Redacci?n/RAG y controles: restricciones numericas.",
+    "exports": [
+      "numeric_block_required",
+      "numeric_generation_options",
+      "grounded_revision_options"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/revision_local.py",
+    "purpose": "Redacci?n/RAG y controles: revision local.",
+    "exports": [
+      "revision_schema",
+      "proposal_schema",
+      "enabled",
+      "revision_spec",
+      "messages",
+      "apply_patch"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/roles_inferencia.py",
+    "purpose": "Redacci?n/RAG y controles: roles inferencia.",
+    "exports": [
+      "is_editorial_revision",
+      "adapter_context",
+      "generation_options",
+      "repetitive_tail",
+      "loop_guard"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_rag_qwen/titulos_editoriales.py",
+    "purpose": "Redacci?n/RAG y controles: titulos editoriales.",
+    "exports": [
+      "title_reframing_notes",
+      "needs_shortening",
+      "topic_terms",
+      "title_value",
+      "make_title_messages",
+      "refine_title"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/afirmaciones_textuales.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: afirmaciones textuales.",
+    "exports": [
+      "catalog",
+      "finalize"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/auditoria_compacta.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: auditoria compacta.",
+    "exports": [
+      "expand",
+      "install"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/auditoria_editorial.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: auditoria editorial.",
+    "exports": [
+      "audit_schema",
+      "canonical",
+      "facts",
+      "text_value",
+      "evidence_catalog",
+      "positive_registration",
+      "factual_alerts",
+      "make_audit_messages",
+      "literal_historical_evidence",
+      "literal_header_omission_check",
+      "finalize_audit"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/common.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: common.",
+    "exports": [
+      "read",
+      "save",
+      "json_object",
+      "comparable_input",
+      "filter_literal_fields",
+      "recover_literal_brief_fields",
+      "recover_literal_visual_preferences",
+      "normalize_visual_regions",
+      "check_input",
+      "check_content",
+      "check_visual_evidence",
+      "separate_empty_regions"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/compilar_prompt_visual.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: compilar prompt visual.",
+    "exports": [
+      "component_issues",
+      "allowed_modes",
+      "compile_visual_prompt"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/contrato_brief_visual.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: contrato brief visual.",
+    "exports": [
+      "normalized",
+      "build_visual_intent",
+      "validate_plan_intent"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/contrato_escena_fisica.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: contrato escena fisica.",
+    "exports": [
+      "normal",
+      "build_contract",
+      "permitted_modes",
+      "validate_contract"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/controles_escena.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: controles escena.",
+    "exports": [
+      "validate_controls",
+      "text_conflicts",
+      "validate_text_policy",
+      "validate_positive_prompt",
+      "unrequested_surface_conflicts",
+      "validate_surface_request"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/creatividad_textual.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: creatividad textual.",
+    "exports": [
+      "safe_general_invitation",
+      "check_consistency",
+      "reconcile"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/direccion_arte.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: direccion arte.",
+    "exports": [
+      "policy",
+      "schema",
+      "validate"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/diseno_compartido.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: diseno compartido.",
+    "exports": [
+      "digest",
+      "design_schema",
+      "design_messages",
+      "validate_design",
+      "finish_design",
+      "verify_artifact",
+      "attach_to_brief",
+      "scene_contract",
+      "render_background"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/distribucion_flexible.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: distribucion flexible.",
+    "exports": [
+      "flexible_containers",
+      "packing_options"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/equilibrio_composicion.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: equilibrio composicion.",
+    "exports": [
+      "font",
+      "title_readability",
+      "largest_empty_fraction",
+      "recent_anchor_history",
+      "semantic_containers",
+      "optimize_composition"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/espacio_editorial.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: espacio editorial.",
+    "exports": [
+      "measured_font",
+      "grid_metrics",
+      "line_footprints",
+      "reading_order",
+      "body_readability",
+      "evaluate_space",
+      "diagnostic_svg"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/estructura_escena.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: estructura escena.",
+    "exports": [
+      "allowed_structures",
+      "validate_structure",
+      "compile_negative_prompt"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/estructura_referencias.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: estructura referencias.",
+    "exports": [
+      "normal",
+      "graphic_evidence",
+      "graphic_context",
+      "model_reference",
+      "structural_brief"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/filtro_ascii.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: filtro ascii.",
+    "exports": [
+      "allowed_ascii_tokens",
+      "filter_allowed"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/fondos_editoriales.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: fondos editoriales.",
+    "exports": [
+      "validate_layers",
+      "union",
+      "open_space",
+      "anchor_box",
+      "rgb",
+      "hexcolor",
+      "center",
+      "primitives",
+      "background",
+      "draw_nodes",
+      "render_layers"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/gramatica_rapida.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: gramatica rapida.",
+    "exports": [
+      "optimize_schema",
+      "validate_reason_contract"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/layout_automatico.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: layout automatico.",
+    "exports": [
+      "font",
+      "editorial_role",
+      "panel_contrast",
+      "balanced_panels_layout",
+      "adaptive_separated_layout",
+      "abstract_background_allowed",
+      "separated_layout",
+      "regions_for_image",
+      "propose_layout"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/layout_diverso.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: layout diverso.",
+    "exports": [
+      "diverse_panels_layout",
+      "recent_layout_history"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/lectura_auditoria.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: lectura auditoria.",
+    "exports": [
+      "normalize_response",
+      "parse_audit_response"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/logistica_textual.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: logistica textual.",
+    "exports": [
+      "plain",
+      "negated_before",
+      "dates",
+      "times",
+      "alerts",
+      "precheck_audit"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/plan_composicion.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: plan composicion.",
+    "exports": [
+      "allocation_schema",
+      "allocation_to_plan",
+      "text_units",
+      "compile_plan"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/politica_integracion_visual.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: politica integracion visual.",
+    "exports": [
+      "integration_policy",
+      "graphical_treatment_requested",
+      "prefer_background_overlay"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/politica_textual.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: politica textual.",
+    "exports": [
+      "failure_feedback",
+      "normalized_copy",
+      "audit_binding",
+      "reusable_audit"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/tecnica_visual.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: tecnica visual.",
+    "exports": [
+      "medium_matches",
+      "requested_medium",
+      "enforce_medium"
+    ]
+  },
+  {
+    "path": "src/template/productor/codigo/modulo_visual_integrado/flujo_completo_v1/visibilidad_adornos.py",
+    "purpose": "Auxiliar importado por el redactor o compositor: visibilidad adornos.",
+    "exports": [
+      "shifted",
+      "canvas_shift",
+      "resolve_visibility"
+    ]
+  },
+  {
+    "path": "src/template/productor/ejecutar_resiliente.py",
+    "purpose": "Configuraci?n o pol?tica activa: ejecutar resiliente.",
+    "exports": []
+  },
+  {
+    "path": "src/template/productor/generar.py",
+    "purpose": "Configuraci?n o pol?tica activa: generar.",
+    "exports": [
+      "render",
+      "main"
+    ]
+  },
+  {
+    "path": "src/template/productor/producto.py",
+    "purpose": "Configuraci?n o pol?tica activa: producto.",
+    "exports": [
+      "atomic",
+      "fingerprint",
+      "canonical",
+      "content_from_raw",
+      "assess",
+      "Store",
+      "activate",
+      "checkpoint",
+      "checkpoint_raw"
+    ]
+  },
+  {
+    "path": "src/template/productor/runtime_medido.py",
+    "purpose": "Configuraci?n o pol?tica activa: runtime medido.",
+    "exports": [
+      "measured"
+    ]
+  },
+  {
+    "path": "src/template/runner.py",
+    "purpose": "Orquestaci?n secuencial, estados y registros por etapa.",
+    "exports": [
+      "read",
+      "save",
+      "sha",
+      "stage",
+      "prompt_image",
+      "job",
+      "measure",
+      "install_groups",
+      "gallery",
+      "run"
+    ]
+  },
+  {
+    "path": "src/template/typography_reference.py",
+    "purpose": "Recuperaci?n de atributos y evidencias tipogr?ficas.",
+    "exports": [
+      "paint_panel",
+      "draw_block",
+      "apply_source",
+      "install"
+    ]
+  },
+  {
+    "path": "src/template/visual_backend.json",
+    "purpose": "Configuraci?n o pol?tica activa: visual backend.",
+    "exports": []
+  }
+]

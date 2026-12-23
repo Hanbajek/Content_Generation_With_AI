@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+-c constraints-visual.txt
+torch
+torchvision
+transformers
+peft
+accelerate
+bitsandbytes
+diffusers
+safetensors
+pillow
+numpy
+psutil
+sentencepiece
+protobuf

@@ -1,0 +1,16 @@
+{
+  "text": {
+    "initial_resolution_success": true,
+    "packages_in_closure": 54,
+    "observed_version_pins": 54,
+    "clean_installation_performed": false,
+    "final_constraint_resolution_success": true
+  },
+  "visual": {
+    "initial_resolution_success": true,
+    "packages_in_closure": 48,
+    "observed_version_pins": 48,
+    "clean_installation_performed": false,
+    "final_constraint_resolution_success": true
+  }
+}
